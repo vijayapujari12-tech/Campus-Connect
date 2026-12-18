@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect - Notice Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Campus Connect</h1><p>Campus Notice Board using REST API and JSON</p></header>
+  <main>
+    <section class="panel">
+      <h2>Add a Notice</h2>
+      <form id="noticeForm">
+        <label>Notice title<input id="title" required maxlength="120" placeholder="Example: Sports Day"></label>
+        <label>Message<textarea id="message" required maxlength="1000" placeholder="Enter notice details"></textarea></label>
+        <label>Posted by<input id="posted_by" required maxlength="80" placeholder="Example: Student Council"></label>
+        <button type="submit">Publish Notice</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <section>
+      <h2>Latest Campus Notices</h2>
+      <button id="refreshBtn" class="secondary">Refresh Notices</button>
+      <div id="notices" class="notices">Loading notices...</div>
+    </section>
+  </main>
+  <footer>Sample academic project · PHP REST API · MySQL · JSON</footer>
+  <script src="app.js"></script>
+</body>
+</html>

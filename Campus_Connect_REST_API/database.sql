@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS campus_connect
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE campus_connect;
+
+CREATE TABLE IF NOT EXISTS notices (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(120) NOT NULL,
+  message TEXT NOT NULL,
+  posted_by VARCHAR(80) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
